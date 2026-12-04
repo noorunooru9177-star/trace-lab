@@ -1,0 +1,6 @@
+{
+  "name": "TraceLab",
+  "description": "Every Experiment. Every Subject. Every Language. AI-powered Laboratory Research and Universal Study Platform powered by Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
